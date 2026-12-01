@@ -1,0 +1,11 @@
+# secrets: never commit
+.env
+.env.*
+!.env.example
+
+# generated data (databases, spans, reports)
+runs/
+
+# python
+__pycache__/
+*.pyc
