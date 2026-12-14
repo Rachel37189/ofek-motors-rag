@@ -93,12 +93,11 @@
 **קישור ציבורי להשוואת הריצות ב־Langfuse:** https://cloud.langfuse.com/project/cmx4vl6cq006oad0eoo037i37/experiments/results?baseline=ef8e2d3101b01fa3&c=3dbae4ae6c0a8d41&c=dff02a46c012d5ac
 (baseline: ‏v3; השוואה: v2 ו־v1. דף ההשוואה דורש התחברות לפרויקט, ולכן מצורפים צילומי מסך.)
 
-צילומי מסך של ההשוואה:
-- `langfuse-compare-averages.png`: הממוצע של כל מדד בכל ריצה, ובכמה משימות הוא עלה (↗) או ירד (↘) לעומת v3. השורות מסודרות לפי הא״ב של שמות המדדים, מלמעלה למטה: abstained, ‏citation_precision, ‏citation_recall, ‏citations_fetched, ‏cites_superseded, ‏cost_usd, ‏coverage, ‏groundedness, ‏must_not_say, ‏n_claims, ‏no_fabrication, ‏primary_share, ‏vital_covered.
-- `langfuse-compare-scores.png`: הציונים של משימות בודדות, עם שמות המדדים. למשל, בשורה הראשונה v1 קיבלה citations_fetched של 0.33, ו־v2 ו־v3 קיבלו 1.00.
+צילום מסך של ההשוואה (`langfuse-compare.png`): ה־Baseline הוא v3 (הריצה של 13:50 UTC), וההשוואה היא ל־v2 ול־v1. בראש הצילום, בשורת SUMMARY, רואים את הממוצע של כל מדד, ובכמה משימות הוא עלה (↗) או ירד (↘) לעומת v3. מתחת לה רואים את הציונים של משימות בודדות.
 
-![השוואת ממוצעים](langfuse-compare-averages.png)
-![ציונים לפי משימה](langfuse-compare-scores.png)
+הממוצעים ב־SUMMARY מחושבים רק על העמוד הנוכחי (20 מתוך 30 משימות) ועל כל ניסיון בנפרד. לכן הם שונים מעט מהטבלה למעלה, שמחושבת על כל 30 המשימות, קודם כממוצע לכל משימה ואחר כך כממוצע כללי.
+
+![השוואת הריצות ב־Langfuse](langfuse-compare.png)
 
 ## חלק 5 (אתגר): השער
 
